@@ -1,6 +1,6 @@
 # Analyzing uhttpd crashes
 
-_TODO_: describe when this happens (sometimes in portal mode and always when webroot does not exist?).
+__TODO__: describe when this happens (sometimes in portal mode and always when webroot does not exist?).
 
 - First, enable debug support in the binary by modifying package/network/services/uhttpd/Makefile: add `TARGET_CFLAGS += -ggdb3 -O0` below `TARGET_LDFLAGS`.
 - Next, enable building the toolchain (we need a gdb which understands mips images).
@@ -23,4 +23,6 @@ From [here](http://stackoverflow.com/questions/5115613/core-dump-file-analysis).
 - print v
 
 ## Further notes
+
+- The connected issue: <<issue 3>>
 - [posts about uhttpd on openwrt](https://dev.openwrt.org/search?q=uhttpd)

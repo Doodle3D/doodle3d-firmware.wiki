@@ -1,6 +1,6 @@
 ## Update mechanism
 
-_TODO_: make this document intelligable
+__TODO__: make this document intelligable
 
 - create a rigid versioning system
 - server-side script to report available versions (scans directory and reports back versions available in xml/json/plain)

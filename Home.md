@@ -8,4 +8,8 @@ This contains notes previously kept in several local files. Keeping notes here i
 
 [analyzing uhttpd crashes](UhttpdCrash)
 
+[outline for self-update functionality](SelfUpdater)
+
 [partial original wiki content](OriginalContent)
+
+[Miscelanneous notes](MiscNotes)

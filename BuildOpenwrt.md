@@ -1,6 +1,6 @@
 # Building OpenWRT for the WifiBox
 
-TODO: add steps to clone openwrt, install required software, create an image (on OSX) and fetch package feeds
+_TODO_: add steps to clone openwrt, install required software, create an image (on OSX) and fetch package feeds
 
 When changing enabled packages, make sure the image has been created (check the timestamp). If not, the contents were probably too large to fit on the device.
 Luci and Python (even mini) are notable for causing this.

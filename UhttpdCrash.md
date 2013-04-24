@@ -1,6 +1,6 @@
 # Analyzing uhttpd crashes
 
-TODO: describe when this happens (sometimes in portal mode and always when webroot does not exist?).
+_TODO_: describe when this happens (sometimes in portal mode and always when webroot does not exist?).
 
 - First, enable debug support in the binary by modifying package/network/services/uhttpd/Makefile: add `TARGET_CFLAGS += -ggdb3 -O0` below `TARGET_LDFLAGS`.
 - Next, enable building the toolchain (we need a gdb which understands mips images).

@@ -22,6 +22,8 @@ From [here](http://stackoverflow.com/questions/5115613/core-dump-file-analysis).
 - list			(display code)
 - print v
 
+Note that remote debugging is also supported: http://wiki.openwrt.org/doc/devel/gdb.
+
 ## Further notes
 
 - The connected issue: <<issue 3>>

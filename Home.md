@@ -2,14 +2,21 @@
 
 This contains notes previously kept in several local files. Keeping notes here is more maintainable and integrates nicely with the issue tracker as well as the repository.
 
-## Notes so far
+## Milestones
 
-[Building OpenWRT](BuildOpenwrt)
+A number of milestones have been created in the issue tracker. Bitbucket sorts them alphanumerically (kind of) so internal milestones are prefixed with '0_', release versions with higher numbers and anything else without any prefix. 'IP' stands for 'Internal Progress'.
 
-[analyzing uhttpd crashes](UhttpdCrash)
+- (0_IP_1)	First development milestone, implementation of basic supporting functionality.
+- (0_IP_2)	Second development milestone, same as 0_IP_1 but in a larger scope.
+- (0_IP_n)	Nth development milestone, at some point one has to be defined at which all core functionality is present and working reasonably well.
+- (1.0)		First release version.
+- (Later)	Indeterminate, but nonetheless wirthwhile implementing at some point.
 
-[outline for self-update functionality](SelfUpdater)
+## Pages on this wiki
 
-[partial original wiki content](OriginalContent)
-
-[Miscelanneous notes](MiscNotes)
+[Building OpenWRT](BuildOpenwrt)  
+[analyzing uhttpd crashes](UhttpdCrash)  
+[outline for self-update functionality](SelfUpdater)  
+[partial original wiki content](OriginalContent)  
+[Miscelanneous notes](MiscNotes)  
+[An outline of the project structure](ProjectOutline)  

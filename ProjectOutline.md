@@ -1,4 +1,4 @@
-# Outline of the Wifibox project
+# Outline of the WifiBox project
 
 Consider this a sketch, including some ideas which might never end up in the final application.
 

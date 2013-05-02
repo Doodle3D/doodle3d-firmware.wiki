@@ -2,6 +2,8 @@
 
 __TODO__: make this document intelligable
 
+_Idea_: could the ipkg tool play a major part here? just releasing a new ipkg at the feed url then would be enough. just need a way to rollback..but ipkg can probably take care of that too
+
 - create a rigid versioning system
 - server-side script to report available versions (scans directory and reports back versions available in xml/json/plain)
 - reported versions translate to archives and checksums (e.g. ?.tar.gz and ?.md5sum)

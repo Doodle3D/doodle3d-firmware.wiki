@@ -15,8 +15,11 @@ A number of milestones have been created in the issue tracker. Bitbucket sorts t
 ## Pages on this wiki
 
 [Building OpenWRT](BuildOpenwrt)  
-[analyzing uhttpd crashes](UhttpdCrash)  
-[outline for self-update functionality](SelfUpdater)  
-[partial original wiki content](OriginalContent)  
-[Miscelanneous notes](MiscNotes)  
+[Analyzing uhttpd crashes](UhttpdCrash)  
+[Outline for self-update functionality](SelfUpdater)  
+[Partial original wiki content](OriginalContent)  
+[Miscellaneous notes](MiscNotes)  
 [An outline of the project structure](ProjectOutline)  
+[Webinterfaces for sending/viewing gcode](GcodeSenders)  
+[Various firmware implementations](Firmwares)  
+[Notes on packaging the code](Packaging)  

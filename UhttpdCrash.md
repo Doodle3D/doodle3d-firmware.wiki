@@ -10,8 +10,7 @@ __TODO__: describe when this happens (sometimes in portal mode and always when w
 - Run it yourself: `uhttpd -f -p 80 -h /www`.
 - Do something to make it crash and voila.
 - After copying the file over to the host computer, open it in gdb with this command: `<gdb-executable> uhttpd <core-file>`.
-  There must be a more logical place, but at least the gdb executable can be found under the `staging_dir/toolchain/<target-spec>/bin` directory.
-  (More likely is `build_dir/target-<spec>/OpenWrt-Toolchain-<spec>/toolchain-<spec>/bin`...add it to the PATH for easier access)
+  The gdb executable can be found under the `staging_dir/toolchain/<target-spec>/bin` directory.
 
 ## Some handy gdb commands
 From [here](http://stackoverflow.com/questions/5115613/core-dump-file-analysis).

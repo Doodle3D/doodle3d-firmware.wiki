@@ -10,15 +10,4 @@ A number of milestones have been created in the issue tracker. Bitbucket sorts t
 - (0_IP_2)	Second development milestone, same as 0_IP_1 but in a larger scope.
 - (0_IP_n)	Nth development milestone, at some point one has to be defined at which all core functionality is present and working reasonably well.
 - (1.0)		First release version.
-- (Later)	Indeterminate, but nonetheless wirthwhile implementing at some point.
-
-## Pages on this wiki
-
-[Building OpenWrt](wiki/BuildOpenwrt)  
-[Analyzing uhttpd crashes](wiki/UhttpdCrash)  
-[Outline for self-update functionality](wiki/SelfUpdater)  
-[Miscellaneous notes](wiki/MiscNotes)  
-[An outline of the project structure](wiki/ProjectOutline)  
-[Webinterfaces for sending/viewing gcode](wiki/GcodeSenders)  
-[Various firmware implementations](wiki/Firmwares)  
-[Notes on packaging the code](wiki/Packaging)  
+- (Later)	Indeterminate, but nonetheless worthwhile implementing at some point.
